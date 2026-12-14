@@ -1,6 +1,6 @@
 [Українська](README.md) · [English](docs/readme/en.md) · [Русский](docs/readme/ru.md) · [Deutsch](docs/readme/de.md) · [Español](docs/readme/es.md) · [Français](docs/readme/fr.md) · [Italiano](docs/readme/it.md) · [日本語](docs/readme/ja.md) · [한국어](docs/readme/ko.md) · [繁體中文](docs/readme/zh-tw.md)
 
-[Discord ManagerUO](https://discord.gg/rxuneC3sg) · Допомога, оновлення й обговорення скриптів десятьма мовами.
+[Discord ManagerUO](https://discord.gg/QVsEAAEM3F) · Допомога, оновлення й обговорення скриптів десятьма мовами.
 
 ---
 
